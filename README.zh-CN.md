@@ -34,7 +34,7 @@ pnpm deploy         # generate + wrangler deploy
 | 变量 | 默认 | 说明 |
 | --- | --- | --- |
 | `NUXT_PUBLIC_SITE_URL` | `https://easytv.ai` | canonical、Open Graph、sitemap |
-| `NUXT_PUBLIC_DEMO_URL` | `https://www.easytv.ai` | 「在线演示」链接 |
+| `NUXT_PUBLIC_DEMO_URL` | `https://www.easytv.com` | 「在线演示」链接 |
 
 GitHub 组织地址在 `nuxt.config.ts`（`githubOrg`）。
 

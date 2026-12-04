@@ -72,6 +72,11 @@ a:focus-visible > .nav-ext { opacity: 1; transform: translate(1px, -1px); }
 @media (min-width: 640px) {
   .nav-link.nav-link--wide { display: inline-flex; }
 }
+/* 「在线体验」是第八项，法语、俄语在 1280 宽下会把导航挤出屏幕，放到 1400 以上才显示（首屏按钮里一直有） */
+.nav-link.nav-link--xwide { display: none; }
+@media (min-width: 1400px) {
+  .nav-link.nav-link--xwide { display: inline-flex; }
+}
 .nav-icon-btn {
   @apply inline-flex h-10 w-10 items-center justify-center rounded-full transition-colors;
   color: var(--fg-2);

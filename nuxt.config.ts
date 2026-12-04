@@ -45,7 +45,7 @@ export default defineNuxtConfig({
     public: {
       siteUrl,
       githubOrg: 'https://github.com/easytv-ai',
-      demoUrl: process.env.NUXT_PUBLIC_DEMO_URL || 'https://www.easytv.ai',
+      demoUrl: process.env.NUXT_PUBLIC_DEMO_URL || 'https://www.easytv.com',
     },
   },
   nitro: {

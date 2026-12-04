@@ -39,7 +39,7 @@ pnpm deploy         # generate + wrangler deploy
 | Variable | Default | Description |
 | --- | --- | --- |
 | `NUXT_PUBLIC_SITE_URL` | `https://easytv.ai` | Canonical URL, Open Graph, sitemap |
-| `NUXT_PUBLIC_DEMO_URL` | `https://www.easytv.ai` | "Live demo" link target |
+| `NUXT_PUBLIC_DEMO_URL` | `https://www.easytv.com` | "Live demo" link target |
 
 The GitHub organisation link is set in `nuxt.config.ts` (`githubOrg`).
 
