@@ -15,7 +15,8 @@
     "demo": "Dùng thử",
     "theme": "Đổi giao diện",
     "language": "Đổi ngôn ngữ",
-    "menu": "Menu"
+    "menu": "Menu",
+    "blog": "Blog"
   },
   "hero": {
     "eyebrow": "Mã nguồn mở · Tự triển khai · AGPL-3.0",
@@ -342,7 +343,8 @@
       "partner": "Đối tác",
       "docs": "Tài liệu",
       "demo": "Trang chính thức",
-      "brand": "Thương hiệu"
+      "brand": "Thương hiệu",
+      "blog": "Blog"
     }
   },
   "docs": {
@@ -546,6 +548,30 @@
       "space": "Chừa khoảng trống quanh logo tối thiểu bằng nửa chiều cao biểu tượng; không đặt sát chữ hoặc hình khác.",
       "size": "Kích thước tối thiểu: 16 pixel cho biểu tượng, rộng 80 pixel cho bản có tên.",
       "dont": "Không kéo giãn, xoay hay đổi màu logo; không thêm viền, bóng đổ hoặc hiệu ứng khác."
+    }
+  },
+  "blog": {
+    "eyebrow": "Blog",
+    "title": "Blog EasyTV",
+    "subtitle": "Ghi chú phát hành, hướng dẫn tự triển khai, bài viết kỹ thuật và giải đáp về giấy phép mã nguồn mở.",
+    "home": "Trang chủ",
+    "docs": "Tài liệu",
+    "all": "Tất cả bài viết",
+    "published": "Đăng ngày",
+    "updated": "Cập nhật",
+    "toc": "Trong bài này",
+    "newer": "Bài mới hơn",
+    "older": "Bài cũ hơn",
+    "back": "Quay lại blog",
+    "fallback": "Bài viết này chưa có bản dịch cho ngôn ngữ của bạn. Đang hiển thị bản gốc.",
+    "empty": "Chưa có bài viết nào.",
+    "feed": "RSS",
+    "categories": {
+      "release": "Phát hành",
+      "selfhost": "Tự triển khai",
+      "engineering": "Kỹ thuật",
+      "license": "Mã nguồn mở và giấy phép",
+      "compare": "So sánh"
     }
   }
 }

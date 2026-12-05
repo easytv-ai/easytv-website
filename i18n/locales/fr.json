@@ -15,7 +15,8 @@
     "demo": "Démo en ligne",
     "theme": "Changer de thème",
     "language": "Changer de langue",
-    "menu": "Menu"
+    "menu": "Menu",
+    "blog": "Blog"
   },
   "hero": {
     "eyebrow": "Open source · Auto-hébergé · AGPL-3.0",
@@ -342,7 +343,8 @@
       "partner": "Partenaires",
       "docs": "Docs",
       "demo": "Site officiel",
-      "brand": "Marque"
+      "brand": "Marque",
+      "blog": "Blog"
     }
   },
   "docs": {
@@ -546,6 +548,30 @@
       "space": "Laissez autour du logo un espace libre d'au moins la moitié de la hauteur de l'icône ; ne le collez pas à d'autres textes ou visuels.",
       "size": "Taille minimale : 16 pixels pour l'icône, 80 pixels de large pour les versions avec logotype.",
       "dont": "Ne déformez pas le logo, ne le faites pas pivoter, ne changez pas ses couleurs et n'ajoutez ni contour, ni ombre, ni autre effet."
+    }
+  },
+  "blog": {
+    "eyebrow": "Blog",
+    "title": "Blog EasyTV",
+    "subtitle": "Notes de version, guides d’auto-hébergement, articles techniques et réponses sur les licences open source.",
+    "home": "Accueil",
+    "docs": "Docs",
+    "all": "Tous les articles",
+    "published": "Publié le",
+    "updated": "Mis à jour le",
+    "toc": "Sur cette page",
+    "newer": "Plus récent",
+    "older": "Plus ancien",
+    "back": "Retour au blog",
+    "fallback": "Cet article n’est pas encore disponible dans votre langue. Voici la version originale.",
+    "empty": "Aucun article pour le moment.",
+    "feed": "RSS",
+    "categories": {
+      "release": "Versions",
+      "selfhost": "Auto-hébergement",
+      "engineering": "Technique",
+      "license": "Open source et licences",
+      "compare": "Comparatifs"
     }
   }
 }

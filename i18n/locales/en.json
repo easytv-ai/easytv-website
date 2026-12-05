@@ -15,7 +15,8 @@
     "demo": "Live demo",
     "theme": "Toggle theme",
     "language": "Change language",
-    "menu": "Menu"
+    "menu": "Menu",
+    "blog": "Blog"
   },
   "hero": {
     "eyebrow": "Open source · Self-hosted · AGPL-3.0",
@@ -342,7 +343,8 @@
       "partner": "Partner",
       "docs": "Docs",
       "demo": "Official site",
-      "brand": "Brand"
+      "brand": "Brand",
+      "blog": "Blog"
     }
   },
   "docs": {
@@ -546,6 +548,30 @@
       "space": "Keep clear space of at least half the icon height on every side; do not crowd it with other text or graphics.",
       "size": "Minimum size is 16 pixels for the icon and 80 pixels wide for versions with the wordmark.",
       "dont": "Do not stretch, rotate or recolor the logo, and do not add outlines, shadows or other effects."
+    }
+  },
+  "blog": {
+    "eyebrow": "Blog",
+    "title": "EasyTV Blog",
+    "subtitle": "Release notes, self-hosting walkthroughs, engineering write-ups and answers about open-source licensing.",
+    "home": "Home",
+    "docs": "Docs",
+    "all": "All posts",
+    "published": "Published",
+    "updated": "Updated",
+    "toc": "On this page",
+    "newer": "Newer",
+    "older": "Older",
+    "back": "Back to blog",
+    "fallback": "This post is not available in your language yet. Showing the original.",
+    "empty": "No posts yet.",
+    "feed": "RSS",
+    "categories": {
+      "release": "Releases",
+      "selfhost": "Self-hosting",
+      "engineering": "Engineering",
+      "license": "Open source & licensing",
+      "compare": "Comparisons"
     }
   }
 }
