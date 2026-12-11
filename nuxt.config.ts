@@ -1,4 +1,4 @@
-import { readdirSync } from 'node:fs'
+import { existsSync, readdirSync } from 'node:fs'
 import process from 'node:process'
 import { fileURLToPath } from 'node:url'
 import tailwindcss from '@tailwindcss/vite'
@@ -7,6 +7,11 @@ import { DOC_PAGES } from './app/utils/docs'
 import { DEFAULT_LOCALE, SITE_LOCALES, localePrefix } from './app/utils/locales'
 
 const siteUrl = process.env.NUXT_PUBLIC_SITE_URL || 'https://easytv.ai'
+/** 协议正文和创作台同一份。本机两个仓库并排时直接引用；单独构建官网时用 app/content/legal。 */
+const siblingLegal = fileURLToPath(new URL('../easytv-web/app/content/legal', import.meta.url))
+const bundledLegal = fileURLToPath(new URL('./app/content/legal', import.meta.url))
+const legalDir = existsSync(siblingLegal) ? siblingLegal : bundledLegal
+const legalPages = ['/legal/terms', '/legal/privacy', '/legal/ai-guidelines'] as const
 // 博客文章：content/blog/<语种>/<slug>.md，各语种的 slug 合并后逐一预渲染
 const blogSlugs = [...new Set(['zh', 'en'].flatMap(code => readdirSync(new URL(`./content/blog/${code}`, import.meta.url)).filter(f => f.endsWith('.md')).map(f => f.slice(0, -3))))]
 
@@ -15,10 +20,16 @@ export default defineNuxtConfig({
   ssr: true,
   modules: ['@nuxtjs/i18n', '@nuxt/eslint'],
   css: ['~/assets/css/main.css', '~/assets/css/docs.css', '~/assets/css/blog.css'],
+  alias: {
+    '#legal': legalDir,
+  },
   vite: {
     plugins: [tailwindcss()],
     // marked 只在文档页用到，不预打包的话首次进文档会整页重载
     optimizeDeps: { include: ['marked'] },
+    server: {
+      fs: { allow: ['..'] },
+    },
   },
   app: {
     head: {
@@ -50,6 +61,7 @@ export default defineNuxtConfig({
       siteUrl,
       githubOrg: 'https://github.com/easytv-ai',
       demoUrl: process.env.NUXT_PUBLIC_DEMO_URL || 'https://www.easytv.com',
+      contactEmail: process.env.NUXT_PUBLIC_CONTACT_EMAIL || '',
     },
   },
   nitro: {
@@ -67,6 +79,8 @@ export default defineNuxtConfig({
           `${prefix}/docs`,
           `${prefix}/brand`,
           `${prefix}/blog`,
+          `${prefix}/pricing`,
+          ...legalPages.map(p => `${prefix}${p}`),
           ...blogSlugs.map(slug => `${prefix}/blog/${slug}`),
           ...DOC_PAGES.map(p => `${prefix}/docs/${p.slug}`),
         ]

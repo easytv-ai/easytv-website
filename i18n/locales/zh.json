@@ -16,7 +16,8 @@
     "theme": "切换主题",
     "language": "切换语言",
     "menu": "菜单",
-    "blog": "博客"
+    "blog": "博客",
+    "pricing": "定价"
   },
   "hero": {
     "eyebrow": "开源 · 自托管 · AGPL-3.0",
@@ -344,7 +345,11 @@
       "docs": "文档",
       "demo": "官方站",
       "brand": "品牌素材",
-      "blog": "博客"
+      "blog": "博客",
+      "pricing": "定价",
+      "terms": "用户服务协议",
+      "privacy": "隐私政策",
+      "ai": "AI 功能使用规范"
     }
   },
   "docs": {
@@ -573,5 +578,38 @@
       "license": "开源与许可",
       "compare": "选型对比"
     }
+  },
+  "legal": {
+    "updated": "最后更新："
+  },
+  "pricing": {
+    "eyebrow": "官方托管",
+    "title": "会员与积分",
+    "subtitle": "创作台按积分结算。下面是官方托管站的参考价，下单以创作台购买页为准。自己部署时，价格在运营后台配置。",
+    "cta": "去创作台开通",
+    "docs": "计费说明",
+    "note": "金额为人民币参考价，可能随运营调整。",
+    "month": "/月",
+    "points": "每月 {n} 积分",
+    "concurrent": "{n} 路并发",
+    "storage": "云存储 {n}",
+    "featured": "常用",
+    "tiers": {
+      "starter": "入门",
+      "creator": "创作",
+      "pro": "专业",
+      "flagship": "旗舰"
+    },
+    "packs_title": "积分包",
+    "packs_desc": "会员买积分包走会员价。有效期按天计。",
+    "pack_points": "{n} 积分",
+    "pack_days": "{n} 天有效",
+    "member_price": "会员 ¥{n}",
+    "how_title": "怎么扣",
+    "how_1": "生成任务按模型预扣积分，失败会退回。",
+    "how_2": "会员有效期内走会员价。",
+    "how_3": "没有定价的模型不能创建任务。",
+    "selfhost_title": "自己部署",
+    "selfhost": "自托管实例的会员价、积分包和支付渠道由你在运营后台配置，不走官方这张价目。对接微信 / 支付宝见计费文档。"
   }
 }

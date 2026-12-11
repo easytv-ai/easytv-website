@@ -16,7 +16,8 @@
     "theme": "Changer de thème",
     "language": "Changer de langue",
     "menu": "Menu",
-    "blog": "Blog"
+    "blog": "Blog",
+    "pricing": "Tarifs"
   },
   "hero": {
     "eyebrow": "Open source · Auto-hébergé · AGPL-3.0",
@@ -344,7 +345,11 @@
       "docs": "Docs",
       "demo": "Site officiel",
       "brand": "Marque",
-      "blog": "Blog"
+      "blog": "Blog",
+      "pricing": "Tarifs",
+      "terms": "Conditions d’utilisation",
+      "privacy": "Politique de confidentialité",
+      "ai": "Règles d’usage des fonctions IA"
     }
   },
   "docs": {
@@ -573,5 +578,38 @@
       "license": "Open source et licences",
       "compare": "Comparatifs"
     }
+  },
+  "legal": {
+    "updated": "Dernière mise à jour : "
+  },
+  "pricing": {
+    "eyebrow": "Studio hébergé",
+    "title": "Abonnements et crédits",
+    "subtitle": "Le studio facture en crédits. Les tarifs ci-dessous concernent le site officiel hébergé ; le paiement se fait sur la page d’achat du studio. En auto-hébergement, vous définissez les prix dans la console d’administration.",
+    "cta": "Ouvrir le studio",
+    "docs": "Doc facturation",
+    "note": "Montants en RMB, à titre indicatif, susceptibles de changer.",
+    "month": "/mois",
+    "points": "{n} crédits / mois",
+    "concurrent": "{n} tâches simultanées",
+    "storage": "Stockage {n}",
+    "featured": "Populaire",
+    "tiers": {
+      "starter": "Découverte",
+      "creator": "Créateur",
+      "pro": "Pro",
+      "flagship": "Flagship"
+    },
+    "packs_title": "Packs de crédits",
+    "packs_desc": "Les membres paient le tarif membre. Les packs expirent après un nombre de jours fixé.",
+    "pack_points": "{n} crédits",
+    "pack_days": "{n} jours",
+    "member_price": "Membre ¥{n}",
+    "how_title": "Fonctionnement",
+    "how_1": "Les tâches de génération gèlent des crédits selon le modèle ; les échecs sont remboursés.",
+    "how_2": "Pendant l’abonnement, le tarif membre s’applique.",
+    "how_3": "Un modèle sans prix ne peut pas lancer de tâche.",
+    "selfhost_title": "Auto-hébergement",
+    "selfhost": "Sur votre instance, les prix d’abonnement, packs et moyens de paiement se configurent dans la console, pas avec cette grille. WeChat / Alipay : voir la doc facturation."
   }
 }

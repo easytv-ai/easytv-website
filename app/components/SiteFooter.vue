@@ -16,6 +16,7 @@ const year = new Date().getFullYear()
         </div>
       </div>
       <nav class="flex flex-wrap gap-x-5 gap-y-2 text-sm" style="color: var(--fg-2)">
+        <NuxtLink :to="localePath('/pricing')">{{ t('footer.links.pricing') }}</NuxtLink>
         <NuxtLink :to="localePath('/docs')" target="_blank">{{ t('footer.links.docs') }}</NuxtLink>
         <NuxtLink :to="localePath('/blog')">{{ t('footer.links.blog') }}</NuxtLink>
         <a :href="links.web" target="_blank" rel="noopener">{{ t('footer.links.web') }}</a>
@@ -24,6 +25,9 @@ const year = new Date().getFullYear()
         <a :href="links.partner" target="_blank" rel="noopener">{{ t('footer.links.partner') }}</a>
         <a :href="links.demo" target="_blank" rel="noopener">{{ t('footer.links.demo') }}</a>
         <NuxtLink :to="localePath('/brand')">{{ t('footer.links.brand') }}</NuxtLink>
+        <NuxtLink :to="localePath('/legal/terms')">{{ t('footer.links.terms') }}</NuxtLink>
+        <NuxtLink :to="localePath('/legal/privacy')">{{ t('footer.links.privacy') }}</NuxtLink>
+        <NuxtLink :to="localePath('/legal/ai-guidelines')">{{ t('footer.links.ai') }}</NuxtLink>
       </nav>
       <div class="text-xs" style="color: var(--fg-3)">© {{ year }} EasyTV · {{ t('footer.license') }}</div>
     </div>

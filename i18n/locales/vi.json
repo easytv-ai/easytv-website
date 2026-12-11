@@ -16,7 +16,8 @@
     "theme": "Đổi giao diện",
     "language": "Đổi ngôn ngữ",
     "menu": "Menu",
-    "blog": "Blog"
+    "blog": "Blog",
+    "pricing": "Giá"
   },
   "hero": {
     "eyebrow": "Mã nguồn mở · Tự triển khai · AGPL-3.0",
@@ -344,7 +345,11 @@
       "docs": "Tài liệu",
       "demo": "Trang chính thức",
       "brand": "Thương hiệu",
-      "blog": "Blog"
+      "blog": "Blog",
+      "pricing": "Giá",
+      "terms": "Thỏa thuận dịch vụ người dùng",
+      "privacy": "Chính sách quyền riêng tư",
+      "ai": "Quy tắc sử dụng tính năng AI"
     }
   },
   "docs": {
@@ -573,5 +578,38 @@
       "license": "Mã nguồn mở và giấy phép",
       "compare": "So sánh"
     }
+  },
+  "legal": {
+    "updated": "Cập nhật lần cuối: "
+  },
+  "pricing": {
+    "eyebrow": "Máy chủ chính thức",
+    "title": "Hội viên và điểm",
+    "subtitle": "Studio tính phí bằng điểm. Giá dưới đây là tham khảo cho bản hosted chính thức; thanh toán lấy trang mua trên studio làm chuẩn. Tự triển khai thì bạn tự đặt giá trong trang quản trị.",
+    "cta": "Mở studio để đăng ký",
+    "docs": "Tài liệu tính phí",
+    "note": "Số tiền là giá tham khảo RMB, có thể thay đổi.",
+    "month": "/tháng",
+    "points": "{n} điểm / tháng",
+    "concurrent": "{n} tác vụ song song",
+    "storage": "Lưu trữ đám mây {n}",
+    "featured": "Phổ biến",
+    "tiers": {
+      "starter": "Nhập môn",
+      "creator": "Sáng tạo",
+      "pro": "Chuyên nghiệp",
+      "flagship": "Flagship"
+    },
+    "packs_title": "Gói điểm",
+    "packs_desc": "Hội viên mua gói theo giá hội viên. Hạn dùng tính theo ngày.",
+    "pack_points": "{n} điểm",
+    "pack_days": "Hiệu lực {n} ngày",
+    "member_price": "Hội viên ¥{n}",
+    "how_title": "Cách trừ điểm",
+    "how_1": "Tác vụ tạo nội dung tạm giữ điểm theo mô hình; thất bại sẽ hoàn lại.",
+    "how_2": "Trong thời hạn hội viên áp dụng giá hội viên.",
+    "how_3": "Mô hình chưa có giá thì không tạo được tác vụ.",
+    "selfhost_title": "Tự triển khai",
+    "selfhost": "Trên máy của bạn, giá hội viên, gói điểm và cổng thanh toán do bạn cấu hình ở trang quản trị, không dùng bảng giá này. WeChat / Alipay xem tài liệu tính phí."
   }
 }

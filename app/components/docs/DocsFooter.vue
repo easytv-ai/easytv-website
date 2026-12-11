@@ -39,8 +39,12 @@ const repos = [
       <div>
         <h3>{{ t('docs.footer_about') }}</h3>
         <NuxtLink :to="localePath('/')">{{ t('docs.home') }}</NuxtLink>
+        <NuxtLink :to="localePath('/pricing')">{{ t('footer.links.pricing') }}</NuxtLink>
         <NuxtLink :to="localePath('/brand')">{{ t('footer.links.brand') }}</NuxtLink>
         <a :href="links.demo" target="_blank" rel="noopener">{{ t('footer.links.demo') }}</a>
+        <NuxtLink :to="localePath('/legal/terms')">{{ t('footer.links.terms') }}</NuxtLink>
+        <NuxtLink :to="localePath('/legal/privacy')">{{ t('footer.links.privacy') }}</NuxtLink>
+        <NuxtLink :to="localePath('/legal/ai-guidelines')">{{ t('footer.links.ai') }}</NuxtLink>
       </div>
       <div>
         <h3>{{ t('docs.footer_docs') }}</h3>

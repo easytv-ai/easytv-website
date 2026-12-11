@@ -1282,3 +1282,58 @@ code.docs-ep-path {
   .brand-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .brand-stage { height: 220px; }
 }
+
+/* ---------- 定价 / 协议 ---------- */
+.price-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr;
+}
+.price-card {
+  padding: 22px 22px 24px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--panel);
+}
+.price-card--featured { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.price-badge {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+}
+.price-amount { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+.price-origin { color: var(--fg-3); font-size: 14px; text-decoration: line-through; }
+.price-pack-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr 1fr;
+}
+.price-pack {
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--panel);
+}
+.legal-nav--on { color: var(--fg); font-weight: 600; }
+.legal-body p,
+.legal-section p { color: var(--fg-2); font-size: 15px; line-height: 1.75; }
+.legal-section { margin-top: 2.25rem; }
+.legal-section h2 { margin-bottom: 0.75rem; font-size: 1.125rem; font-weight: 600; }
+.legal-section h3 { margin: 1.25rem 0 0.5rem; font-size: 1rem; font-weight: 600; }
+.legal-section ul { margin-top: 0.75rem; padding-left: 1.25rem; list-style: disc; }
+.legal-section li { margin-top: 0.4rem; color: var(--fg-2); font-size: 15px; line-height: 1.7; }
+.legal-section li::marker { color: var(--fg-3); }
+.legal-sub { margin-top: 0.5rem; }
+@media (min-width: 768px) {
+  .price-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1100px) {
+  .price-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .price-pack-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

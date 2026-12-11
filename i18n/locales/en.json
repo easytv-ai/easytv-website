@@ -16,7 +16,8 @@
     "theme": "Toggle theme",
     "language": "Change language",
     "menu": "Menu",
-    "blog": "Blog"
+    "blog": "Blog",
+    "pricing": "Pricing"
   },
   "hero": {
     "eyebrow": "Open source · Self-hosted · AGPL-3.0",
@@ -344,7 +345,11 @@
       "docs": "Docs",
       "demo": "Official site",
       "brand": "Brand",
-      "blog": "Blog"
+      "blog": "Blog",
+      "pricing": "Pricing",
+      "terms": "Terms of Service",
+      "privacy": "Privacy Policy",
+      "ai": "AI Feature Guidelines"
     }
   },
   "docs": {
@@ -573,5 +578,38 @@
       "license": "Open source & licensing",
       "compare": "Comparisons"
     }
+  },
+  "legal": {
+    "updated": "Last updated: "
+  },
+  "pricing": {
+    "eyebrow": "Hosted studio",
+    "title": "Membership & credits",
+    "subtitle": "The studio bills in credits. Prices below are for the official hosted site; checkout on the studio purchase page is authoritative. If you self-host, you set prices in the admin console.",
+    "cta": "Open studio checkout",
+    "docs": "Billing docs",
+    "note": "Amounts are RMB list prices and may change.",
+    "month": "/mo",
+    "points": "{n} credits / month",
+    "concurrent": "{n} concurrent jobs",
+    "storage": "{n} cloud storage",
+    "featured": "Popular",
+    "tiers": {
+      "starter": "Starter",
+      "creator": "Creator",
+      "pro": "Pro",
+      "flagship": "Flagship"
+    },
+    "packs_title": "Credit packs",
+    "packs_desc": "Members pay the member price. Packs expire after a set number of days.",
+    "pack_points": "{n} credits",
+    "pack_days": "{n} days",
+    "member_price": "Member ¥{n}",
+    "how_title": "How credits work",
+    "how_1": "Generation tasks freeze credits by model; failed jobs are refunded.",
+    "how_2": "Active memberships use member rates.",
+    "how_3": "Models without a price cannot start a task.",
+    "selfhost_title": "Self-hosting",
+    "selfhost": "On your own instance, membership prices, credit packs and payment channels are configured in the admin console, not this price list. WeChat / Alipay setup is in the billing docs."
   }
 }

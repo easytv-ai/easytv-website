@@ -16,7 +16,8 @@
     "theme": "切換主題",
     "language": "切換語言",
     "menu": "選單",
-    "blog": "部落格"
+    "blog": "部落格",
+    "pricing": "定價"
   },
   "hero": {
     "eyebrow": "開源 · 自架 · AGPL-3.0",
@@ -344,7 +345,11 @@
       "docs": "文件",
       "demo": "官方站",
       "brand": "品牌素材",
-      "blog": "部落格"
+      "blog": "部落格",
+      "pricing": "定價",
+      "terms": "使用者服務協議",
+      "privacy": "隱私政策",
+      "ai": "AI 功能使用規範"
     }
   },
   "docs": {
@@ -573,5 +578,38 @@
       "license": "開源與授權",
       "compare": "選型比較"
     }
+  },
+  "legal": {
+    "updated": "最後更新："
+  },
+  "pricing": {
+    "eyebrow": "官方託管",
+    "title": "會員與積分",
+    "subtitle": "創作台按積分結算。以下是官方託管站的參考價，下單以創作台購買頁為準。自行部署時，價格在營運後台設定。",
+    "cta": "前往創作台開通",
+    "docs": "計費說明",
+    "note": "金額為人民幣參考價，可能隨營運調整。",
+    "month": "/月",
+    "points": "每月 {n} 積分",
+    "concurrent": "{n} 路並行",
+    "storage": "雲端儲存 {n}",
+    "featured": "常用",
+    "tiers": {
+      "starter": "入門",
+      "creator": "創作",
+      "pro": "專業",
+      "flagship": "旗艦"
+    },
+    "packs_title": "積分包",
+    "packs_desc": "會員買積分包走會員價。有效期按天計算。",
+    "pack_points": "{n} 積分",
+    "pack_days": "{n} 天有效",
+    "member_price": "會員 ¥{n}",
+    "how_title": "怎麼扣",
+    "how_1": "生成任務依模型預扣積分，失敗會退回。",
+    "how_2": "會員有效期內走會員價。",
+    "how_3": "沒有定價的模型不能建立任務。",
+    "selfhost_title": "自行部署",
+    "selfhost": "自架實例的會員價、積分包和支付管道由你在營運後台設定，不走官方這張價目。對接微信 / 支付寶見計費文件。"
   }
 }

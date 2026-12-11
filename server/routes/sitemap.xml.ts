@@ -7,7 +7,7 @@ import { readBlogPosts } from '../utils/content'
 // 博客只有简体中文和英文两份正文，其它语种的博客页不进站点地图。
 export default defineEventHandler(async (event) => {
   const site = String(useRuntimeConfig(event).public.siteUrl).replace(/\/$/, '')
-  const paths = ['', '/docs', '/brand', ...DOC_PAGES.map(p => `/docs/${p.slug}`)]
+  const paths = ['', '/docs', '/brand', '/pricing', '/legal/terms', '/legal/privacy', '/legal/ai-guidelines', ...DOC_PAGES.map(p => `/docs/${p.slug}`)]
   const loc = (code: string, path: string) => `${site}${localePrefix(code)}${path}` || site
   type Locale = { code: string, language: string }
 
