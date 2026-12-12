@@ -147,7 +147,7 @@ function docsHighlighter() {
   return highlighterTask
 }
 
-/** 给代码块上 github-light / github-dark 双色，和 New API 文档同一套。 */
+/** 给代码块上 github-light / github-dark 双色。 */
 export async function highlightCode(code: string, lang: string) {
   const hl = await docsHighlighter()
   const used = CODE_LANG[lang] || 'plaintext'
