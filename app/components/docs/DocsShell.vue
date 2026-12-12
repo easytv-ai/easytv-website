@@ -21,7 +21,7 @@ const toc = useDocsToc()
 // 目录由页面在异步 setup 之后写入，SSR 时外壳先渲染、拿不到；挂载后再显示，避免 hydration 不一致。
 const tocReady = ref(false)
 const activeIds = ref<string[]>([])
-const tocListEl = ref<HTMLElement | null>(null)
+const tocListEl = shallowRef<HTMLElement | null>(null)
 const thumb = ref({ top: 0, height: 0 })
 const track = ref({ width: 0, height: 0, mask: '' })
 const opened = useState<Record<string, boolean>>('docs-api-opened', () => ({}))
