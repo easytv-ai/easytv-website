@@ -34,7 +34,7 @@ useSeoMeta({
         <nav class="mb-8 flex flex-wrap gap-x-4 gap-y-2 text-sm" style="color: var(--fg-3)">
           <NuxtLink :to="localePath('/legal/terms')" :class="{ 'legal-nav--on': kind === 'terms' }">{{ t('footer.links.terms') }}</NuxtLink>
           <NuxtLink :to="localePath('/legal/privacy')" :class="{ 'legal-nav--on': kind === 'privacy' }">{{ t('footer.links.privacy') }}</NuxtLink>
-          <NuxtLink :to="localePath('/legal/ai-guidelines')" :class="{ 'legal-nav--on': kind === 'ai' }">{{ t('footer.links.ai') }}</NuxtLink>
+          <NuxtLink :to="localePath('/legal/ai-guidelines')" :class="{ 'legal-nav--on': kind === 'ai-guidelines' }">{{ t('footer.links.ai') }}</NuxtLink>
         </nav>
         <h1 class="h-display">{{ document.title }}</h1>
         <p class="mt-3 text-sm" style="color: var(--fg-3)">{{ t('legal.updated') }}{{ document.updatedAt }}</p>
