@@ -21,7 +21,7 @@ description: easytv-web 能做什麼、常用路由，以及如何指向你的�
 
 | 路徑 | 說明 |
 | --- | --- |
-| `/agent` | 首頁（`/` 會 301 到這裡） |
+| `/` | 首頁（舊地址 `/agent` 會 301 到這裡） |
 | `/explore` `/studio` `/following` `/rank` | 作品流、推薦、追蹤、排行榜 |
 | `/create` | 一句話成片：輸入 → 企劃案 → 分層生成 → 合成 |
 | `/canvas` | 自由畫布。`?id=` 開啟既有畫布，`?project_id=` 從專案新建 |

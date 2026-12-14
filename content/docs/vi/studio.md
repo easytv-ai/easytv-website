@@ -21,7 +21,7 @@ Studio là frontend dành cho người sáng tác, kho mã [easytv-web](https://
 
 | Đường dẫn | Ý nghĩa |
 | --- | --- |
-| `/agent` | Trang chủ (`/` chuyển hướng 301 về đây) |
+| `/` | Trang chủ (địa chỉ cũ `/agent` chuyển hướng 301 về đây) |
 | `/explore` `/studio` `/following` `/rank` | Bảng tin, tuyển chọn, đang theo dõi, bảng xếp hạng |
 | `/create` | Một câu thành phim: prompt → kế hoạch → tạo theo từng lớp → dựng phim |
 | `/canvas` | Canvas tự do. `?id=` mở một canvas, `?project_id=` tạo mới từ một dự án |

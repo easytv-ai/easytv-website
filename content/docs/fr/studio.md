@@ -21,7 +21,7 @@ Le studio est le front-end des créateurs ; son dépôt est [easytv-web](https:/
 
 | Chemin | Signification |
 | --- | --- |
-| `/agent` | Accueil (`/` y redirige en 301) |
+| `/` | Accueil (l’ancienne adresse `/agent` y redirige en 301) |
 | `/explore` `/studio` `/following` `/rank` | Fil d'actualité, à la une, abonnements, classements |
 | `/create` | Film en une phrase : prompt → note d'intention → génération par couches → montage |
 | `/canvas` | Canevas libre. `?id=` en ouvre un, `?project_id=` en crée un à partir d'un projet |

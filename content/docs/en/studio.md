@@ -21,7 +21,7 @@ The studio is the creator front end, repository [easytv-web](https://github.com/
 
 | Path | Meaning |
 | --- | --- |
-| `/agent` | Home (`/` 301s here) |
+| `/` | Home (legacy `/agent` 301s here) |
 | `/explore` `/studio` `/following` `/rank` | Feed, featured, following, rankings |
 | `/create` | One-prompt film: prompt → plan → layered gen → compose |
 | `/canvas` | Free canvas. `?id=` opens one, `?project_id=` creates from a project |
