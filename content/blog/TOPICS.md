@@ -17,7 +17,6 @@
 - 不想配邮件和短信，本地开发怎么登录 EasyTV？
 
 ### 技术分享（engineering）
-- EasyTV 的积分是怎么实现预扣、结算和退回的？
 - 一句话成片在后端分成哪几步？
 - 画布为什么整张存成 JSON？版本和并发修改怎么处理？
 - 3D 导演台是怎么接进画布的？
@@ -41,6 +40,7 @@
 
 ### 技术分享（engineering）
 - EasyTV 的架构是怎样的？三个前端、一个后端和模型网关怎么配合？ → how-easytv-is-put-together
+- EasyTV 的积分是怎么实现预扣、结算和退回的？ → how-credits-freeze-settle-refund
 
 ### 开源与许可（license）
 - EasyTV 用的 AGPL-3.0 能商用吗？什么时候要买商业许可？ → agpl-commercial-use
