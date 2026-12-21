@@ -10,7 +10,6 @@
 - （某个产品仓库的 CHANGELOG.md 出现新的正式版本号时，为它写一篇；只有 Unreleased 时不写）
 
 ### 自部署实战（selfhost）
-- EasyTV 的前端怎么部署到 Cloudflare Workers、Node 主机或 Docker？
 - 怎么给自部署的 EasyTV 接上微信支付和支付宝？
 - 多台机器跑 EasyTV 后端，生成和合成任务怎么分流？
 - 自部署 EasyTV 需要装 ffmpeg 吗？没装会影响哪些功能？
@@ -37,6 +36,7 @@
 - 怎么把 OpenAI 兼容网关接到 EasyTV？定价是怎么算出来的？ → connect-openai-compatible-gateway
 - 自部署 EasyTV 后文生视频正常、图生视频失败，怎么办？ → image-to-video-needs-public-url
 - EasyTV 上线前要检查哪些配置？一份生产部署清单 → production-deployment-checklist
+- EasyTV 的前端怎么部署到 Cloudflare Workers、Node 主机或 Docker？ → deploy-frontends-workers-node-docker
 
 ### 技术分享（engineering）
 - EasyTV 的架构是怎样的？三个前端、一个后端和模型网关怎么配合？ → how-easytv-is-put-together
